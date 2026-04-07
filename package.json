@@ -1,0 +1,13 @@
+{
+  "name": "express-pg-pool-server",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "check": "node check-db.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "pg": "^8.11.3"
+  }
+}
